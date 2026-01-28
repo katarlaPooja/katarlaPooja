@@ -1,16 +1,25 @@
-## Hi there 👋
+## Hi there 👋 I’m Pooja Katarla
 
-<!--
-**katarlaPooja/katarlaPooja** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 ECE Graduate | Aspiring Software & Core Engineer  
+💻 Python | Embedded Systems | Arduino | IoT  
+🌱 Actively learning and building hands-on projects  
+🎯 Open to entry-level Software & ECE/Core roles
 
-Here are some ideas to get you started:
+### 🔧 Skills & Interests
+- Python programming & problem-solving  
+- Embedded systems and Arduino-based projects  
+- IoT fundamentals and hardware–software integration  
+- Git, GitHub, and basic Linux concepts  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📂 What you’ll find here
+- Practice projects and learning code  
+- Python programs and mini-projects  
+- Embedded / Arduino project implementations  
+
+### 🤝 Looking for
+- Learning opportunities  
+- Entry-level roles and internships  
+- Collaboration on beginner-friendly projects  
+
+📫 **Reach me on LinkedIn:**  
+https://www.linkedin.com/in/poojakatarla
